@@ -11,63 +11,71 @@ section:
 # Your experiences
 experiences:
 - company:
-    name: Example Co.
-    url: "https://www.example.com"
-    location: Dhaka Branch
-    logo: /images/sections/experiences/company1.jpg
+    name: Confluent
+    url: "https://www.confluent.io/"
+    location: United Kingdom, London
+    logo: /images/sections/experiences/confluent-1.png
     # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company1.jpg
+    darkLogo: /images/sections/experiences/confluent-dark-1.png
     # company overview
-    overview: Example Co. is a widely recognized company for cloud-native development. It builds tools for Kubernetes.
+    overview: Confluent provides a data streaming platform, founded by the creators of the open-source Apache Kafka project.
   positions:
   - designation: Senior Software Engineer
-    start: Nov 2019
+    start: Nov 2025
     # don't provide end date if you are currently working there. It will be replaced by "Present"
     # end: Dec 2020
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Design and develop XYZ tool for ABC task
-    - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
-    - Lead backend team.
-
-  - designation: Junior Software Engineer
-    start: Nov 2017
-    end: Oct 2019
-    responsibilities:
-    - Implement and test xyz feature for abc tool.
-    - Support client for abc tool.
-    - Learn k,d,w technology for xyz.
+    - Maintain the Java Client and Kafka Streams for Apache Kafka.
 
 - company:
-    name: PreExample Co.
-    url: "https://www.example.com"
-    location: Nowhere
-    logo: /images/sections/experiences/company2.jpg
+    name: TapPay
+    url: "https://www.tappaysdk.com/"
+    location: Taipei
+    logo: /images/sections/experiences/tappay.png
     # Can optionally show a different logo for dark theme
     # darkLogo: /images/sections/experiences/company2.jpg
-    overview: PreExample Co. is a gateway company to enter into Example co. So, nothing special here.
+    overview: TapPay is a leading fintech company in Taiwan.
   positions:
-  - designation: Software Engineer
-    start: March 2016
-    end: May 2017
+  - designation: Senior Software Engineer
+    start: Nov 2023
+    end: Oct 2025
     responsibilities:
-    - Write lots of example codes.
-    - Read lots of examples.
-    - See lots of example videos.
+    - Served as primary technical coordinator between RDs, PMs, and POs, successfully delivering key features that automated manual operational processes, reducing customer service workload by 30% and eliminating daily manual data retrieval tasks.
+    - Led Spring Boot migration (2.7 → 3.2), documented key feature updates and breaking changes, then organized team knowledge-sharing sessions to improve team skills and prepare for future upgrades.
+    - Redesigned legacy onboarding system, reducing POS vendor onboarding time from 7 days to 1 day (85% improvement) and eliminating 63% of manual work requirements.
+    - Led AWS cost optimization initiative to investigate expense surge, diagnosed third-party application bugs as root cause, drove vendor bug fixes while implementing company-specific internal optimizations that reduced infrastructure spending by 47% while maintaining system performance.
+    - Created and promoted a new technical proposal process from scratch, establishing structured evaluation steps for new tech stack adoption and building a collaborative decision-making culture across teams.
 
 - company:
-    name: Intern Counting Company (ICC).
-    url: "https://www.example.com"
-    location: Intern Land
-    logo: /images/sections/experiences/company3.jpg
+    name: EC Healthcare
+    url: "https://www.echealthcare.com/"
+    location: Taipei
+    logo: /images/sections/experiences/ec.png
     # Can optionally show a different logo for dark theme
     # darkLogo: /images/sections/experiences/company3.jpg
-    overview: Intern counting Company (ICC) is responsible for counting worldwide intern Engineers.
+    overview: EC Healthcare is a leading healthcare company in Hong Kong.
   positions:
-  - designation: Intern
-    start: Jun 2015
-    end: Jan 2016
+  - designation: Backend Engineer
+    start: Jan 2023
+    end: Sep 2023
     responsibilities:
-    - Count lost of interns.
-    - Count more interns.
-    - Count me as an intern.
+    - Introduced integration testing from scratch, creating isolated test environments by Test Containers and integrating them into the CI/CD pipeline. This improved system reliability and stability, reducing manual testing and bug-fixing time by 60%
+    - Implemented GitLab CI/CD pipelines to automate deployments, reducing the time for deploying and testing a single microservice from 15 minutes to under 5 minutes.
+    - Collaborated with colleagues to develop a tool for converting database specifications into JPA entities via Web UI or plain text. This tool reduced the time spent on database specification-related tickets by approximately 30%.
+
+- company:
+    name: Transition Technologies PSC
+    url: "https://www.ttpsc.com"
+    location: Taipei
+    logo: /images/sections/experiences/ttpsc.png
+    # Can optionally show a different logo for dark theme
+    # darkLogo: /images/sections/experiences/company3.jpg
+    overview: TTPSC is responsible for IoT introduction and system integrations.
+  positions:
+  - designation: Java Developer
+    start: Sep 2019
+    end: Dec 2022
+    responsibilities:
+    - Participated in a project across the EU and NA to develop an industrial system. Collaborated with the team to complete the development of 7 modules..
+    - Planning and implementing integration and connectivity solutions for an IoT project.

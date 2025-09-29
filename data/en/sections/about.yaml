@@ -19,7 +19,7 @@ company:
 # resume: "files/resume.pdf"
 
 # a summary about you
-summary: 'I am a software engineer by day, an open-source contributor by night. Currently, I am an Apache Kafka committer and a member of ALC Taipei.'
+summary: 'I am a software engineer by day, and an open-source contributor by night. Currently, I am an Apache Kafka committer and a member of ALC Taipei.'
 
 # your social links
 # give as many as you want. use font-awesome for the icons.
@@ -47,9 +47,20 @@ resourceLinks:
 # You can also show a circular bar indicating the level of expertise on a certain skill
 badges:
 - type: certification
+  name: Apache Kafka Committer
+  url: "https://people.apache.org/phonebook.html?uid=frankvicky"
+  badge: "https://www.apache.org/foundation/press/kit/img/the-apache-way-badge/ASF_Badge_apacheway-purple.png"
+
+# - type: certification
+# name: Member Of ALC Taipei
+# url: "https://cwiki.apache.org/confluence/display/COMDEV/ALC+Taipei"
+# badge: "https://cwiki.apache.org/confluence/download/attachments/370444897/IMG_7517.jpg"
+
+- type: certification
   name: AWS Certified Solutions Architect - Associate
   url: "https://cp.certmetrics.com/amazon/en/public/verify/credential/f707a391fe3141129d089826e41cfc5c"
   badge: "https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png"
+
 
 # you can also provide color code instead of the color name
 # - type: soft-skill-indicator
